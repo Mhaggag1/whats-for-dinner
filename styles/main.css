@@ -1,0 +1,82 @@
+.nav-icon {
+   width: 60px;
+   height: 60px;
+   background-color: #ff5016;
+}
+
+.nav-right-icons a {
+   color: rgb(66, 66, 66);
+   transition: 0.2s;
+}
+
+.nav-right-icons a:hover {
+   color: #ff5016;
+}
+
+.review {
+   top: 20px;
+   left: 20px;
+}
+
+.meal-img-b {
+   bottom: 20px;
+   left: 60%;
+   transform: translate(-60%);
+}
+
+.orange-text {
+   color: #ff5016;
+}
+
+.orange-bg-subtle {
+   background-color: #fdb2997b;
+}
+
+.orange-bg {
+   background-color: #ff5016;
+}
+
+.nav-item button {
+   color: #564a47;
+   font-weight: 700;
+   font-size: 20px;
+}
+
+.nav-item button:hover {
+   color: #2e2e2e !important;
+}
+
+.nav-item button.active {
+   color: #ff5016 !important;
+}
+
+.tab-content {
+   max-height: 50vh;
+}
+
+.chef {
+   border-left: 5px solid #ff5016;
+   border-radius: 15px;
+}
+
+.try {
+   transition: 0.2s;
+}
+
+.try:hover {
+   transform: scale(1.03);
+}
+
+.warning-left-border {
+   border-left: 5px solid tomato;
+}
+
+.img-wraper {
+   overflow: hidden;
+}
+
+.img-wraper img {
+   height: 100% !important;
+   object-fit: cover !important;
+   object-position: center !important;
+}
